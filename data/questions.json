@@ -1,0 +1,1887 @@
+[
+  {
+    "id": "q-001",
+    "sourceQuiz": 1,
+    "sourceImage": [
+      "1_quiz_1part.png"
+    ],
+    "prompt": "Two countries have the same output per worker, but Country A has a lower output per capita than Country B. A likely reason is that Country A has:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Higher participation/employment rate (more workers per person)"
+      },
+      {
+        "id": "b",
+        "text": "Faster technological progress"
+      },
+      {
+        "id": "c",
+        "text": "Higher capital per worker"
+      },
+      {
+        "id": "d",
+        "text": "Lower participation/employment rate (fewer workers per person)"
+      }
+    ],
+    "correctOptionId": "d",
+    "correctAnswerText": "Lower participation/employment rate (fewer workers per person)",
+    "explanation": "The correct answer is: Lower participation/employment rate (fewer workers per person)"
+  },
+  {
+    "id": "q-002",
+    "sourceQuiz": 1,
+    "sourceImage": [
+      "1_quiz_1part.png"
+    ],
+    "prompt": "The golden-rule level of capital is defined as the steady-state capital level that:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Makes the saving rate equal to zero"
+      },
+      {
+        "id": "b",
+        "text": "Maximizes steady-state output per worker"
+      },
+      {
+        "id": "c",
+        "text": "Maximizes steady-state consumption per worker"
+      },
+      {
+        "id": "d",
+        "text": "Minimizes depreciation per worker"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctAnswerText": "Maximizes steady-state consumption per worker",
+    "explanation": "The correct answer is: Maximizes steady-state consumption per worker"
+  },
+  {
+    "id": "q-003",
+    "sourceQuiz": 1,
+    "sourceImage": [
+      "1_quiz_1part.png"
+    ],
+    "prompt": "Sustained long-run economic growth is crucial primarily because it:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Leads to very large differences in living standards over long horizons."
+      },
+      {
+        "id": "b",
+        "text": "Eliminates the need for redistribution and social policy."
+      },
+      {
+        "id": "c",
+        "text": "Explains short-run business cycle fluctuations."
+      },
+      {
+        "id": "d",
+        "text": "Ensures that income differences across countries remain small."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctAnswerText": "Leads to very large differences in living standards over long horizons.",
+    "explanation": "The correct answer is: Leads to very large differences in living standards over long horizons."
+  },
+  {
+    "id": "q-004",
+    "sourceQuiz": 1,
+    "sourceImage": [
+      "1_quiz_1part.png"
+    ],
+    "prompt": "In the Solow model with depreciation rate delta, the law of motion for capital is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "K_(t+1) = (1 - delta)K_t + I_t"
+      },
+      {
+        "id": "b",
+        "text": "K_(t+1) = K_t + delta K_t + I_t"
+      },
+      {
+        "id": "c",
+        "text": "K_(t+1) = (1 + delta)K_t - I_t"
+      },
+      {
+        "id": "d",
+        "text": "K_(t+1) = I_t - delta"
+      }
+    ],
+    "correctOptionId": "a",
+    "correctAnswerText": "K_(t+1) = (1 - delta)K_t + I_t",
+    "explanation": "The correct answer is: K_(t+1) = (1 - delta)K_t + I_t"
+  },
+  {
+    "id": "q-005",
+    "sourceQuiz": 1,
+    "sourceImage": [
+      "1_quiz_1part.png"
+    ],
+    "prompt": "\"Poorer countries tend to grow faster than richer countries after controlling for saving rates, population growth, and institutions.\" This statement is best described as:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Absolute (unconditional) convergence"
+      },
+      {
+        "id": "b",
+        "text": "Conditional convergence"
+      },
+      {
+        "id": "c",
+        "text": "Divergence"
+      },
+      {
+        "id": "d",
+        "text": "The golden rule"
+      }
+    ],
+    "correctOptionId": "b",
+    "correctAnswerText": "Conditional convergence",
+    "explanation": "The correct answer is: Conditional convergence"
+  },
+  {
+    "id": "q-006",
+    "sourceQuiz": 1,
+    "sourceImage": [
+      "1_quiz_2part.png"
+    ],
+    "prompt": "On a graph with the vertical axis in logs, a country's real GDP per capita series appears as a straight line with a constant slope. This most directly implies:",
+    "options": [
+      {
+        "id": "a",
+        "text": "GDP per capita grows at an increasing percentage rate"
+      },
+      {
+        "id": "b",
+        "text": "GDP per capita grows at a constant percentage rate"
+      },
+      {
+        "id": "c",
+        "text": "GDP per capita fluctuates randomly around a trend with zero growth"
+      },
+      {
+        "id": "d",
+        "text": "GDP per capita is constant over time"
+      }
+    ],
+    "correctOptionId": "b",
+    "correctAnswerText": "GDP per capita grows at a constant percentage rate",
+    "explanation": "The correct answer is: GDP per capita grows at a constant percentage rate"
+  },
+  {
+    "id": "q-007",
+    "sourceQuiz": 1,
+    "sourceImage": [
+      "1_quiz_2part.png"
+    ],
+    "prompt": "In the Solow model without technological progress (and constant population/employment), a permanent increase in the saving rate s:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Has no effect on either the long-run level or growth rate of output per worker"
+      },
+      {
+        "id": "b",
+        "text": "Permanently increases the long-run growth rate of output per worker"
+      },
+      {
+        "id": "c",
+        "text": "Permanently decreases the long-run growth rate of output per worker"
+      },
+      {
+        "id": "d",
+        "text": "Has no effect on the long-run growth rate of output per worker, but raises its long-run level"
+      }
+    ],
+    "correctOptionId": "d",
+    "correctAnswerText": "Has no effect on the long-run growth rate of output per worker, but raises its long-run level",
+    "explanation": "The correct answer is: Has no effect on the long-run growth rate of output per worker, but raises its long-run level"
+  },
+  {
+    "id": "q-008",
+    "sourceQuiz": 1,
+    "sourceImage": [
+      "1_quiz_2part.png"
+    ],
+    "prompt": "Assume a closed economy, zero public saving, and private saving S = sY. Then investment is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "I = sdeltaY"
+      },
+      {
+        "id": "b",
+        "text": "I = Y / s"
+      },
+      {
+        "id": "c",
+        "text": "I = sY"
+      },
+      {
+        "id": "d",
+        "text": "I = (1 - s)Y"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctAnswerText": "I = sY",
+    "explanation": "The correct answer is: I = sY"
+  },
+  {
+    "id": "q-009",
+    "sourceQuiz": 1,
+    "sourceImage": [
+      "1_quiz_2part.png"
+    ],
+    "prompt": "Two countries have identical GDP per capita today. Country A grows at 1% per year, while Country B grows at 2% per year for the next 50 years. The main implication of this difference is that:",
+    "options": [
+      {
+        "id": "a",
+        "text": "The income difference between the two countries will remain small because growth rates differ by only 1 percentage point."
+      },
+      {
+        "id": "b",
+        "text": "Country B will have a slightly higher GDP per capita, but the difference will be economically negligible."
+      },
+      {
+        "id": "c",
+        "text": "Country B will end up with a much higher GDP per capita due to compounding over time."
+      },
+      {
+        "id": "d",
+        "text": "The higher growth rate of Country B is irrelevant for long-run living standards."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctAnswerText": "Country B will end up with a much higher GDP per capita due to compounding over time.",
+    "explanation": "The correct answer is: Country B will end up with a much higher GDP per capita due to compounding over time."
+  },
+  {
+    "id": "q-010",
+    "sourceQuiz": 1,
+    "sourceImage": [
+      "1_quiz_2part.png"
+    ],
+    "prompt": "In steady state (with constant employment and no technological progress), capital per worker is constant. The steady-state condition is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "f(k*) = sdelta"
+      },
+      {
+        "id": "b",
+        "text": "s f(k*) = delta k*"
+      },
+      {
+        "id": "c",
+        "text": "delta f(k*) = k*"
+      },
+      {
+        "id": "d",
+        "text": "s f(k*) > delta k*"
+      }
+    ],
+    "correctOptionId": "b",
+    "correctAnswerText": "s f(k*) = delta k*",
+    "explanation": "The correct answer is: s f(k*) = delta k*"
+  },
+  {
+    "id": "q-011",
+    "sourceQuiz": 3,
+    "sourceImage": [
+      "3_quiz_1part.png"
+    ],
+    "prompt": "In a Solow model with technological progress, a permanent increase in the saving rate:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Permanently increases the long-run growth rate of output per worker"
+      },
+      {
+        "id": "b",
+        "text": "Leaves the long-run growth rate unchanged but raises the long-run level of output per effective worker"
+      },
+      {
+        "id": "c",
+        "text": "Leaves both the long-run growth rate and the long-run level of output per effective worker unchanged"
+      },
+      {
+        "id": "d",
+        "text": "Permanently decreases the long-run growth rate of output per worker"
+      }
+    ],
+    "correctOptionId": "b",
+    "correctAnswerText": "Leaves the long-run growth rate unchanged but raises the long-run level of output per effective worker",
+    "explanation": "The correct answer is: Leaves the long-run growth rate unchanged but raises the long-run level of output per effective worker"
+  },
+  {
+    "id": "q-012",
+    "sourceQuiz": 3,
+    "sourceImage": [
+      "3_quiz_1part.png"
+    ],
+    "prompt": "Climate change represents a fundamental market failure mainly because:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Emissions directly reduce labour supply in all economies"
+      },
+      {
+        "id": "b",
+        "text": "Private firms always underproduce energy"
+      },
+      {
+        "id": "c",
+        "text": "Emissions impose social costs that are not fully reflected in private decisions"
+      },
+      {
+        "id": "d",
+        "text": "Climate damages are purely measurement errors"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctAnswerText": "Emissions impose social costs that are not fully reflected in private decisions",
+    "explanation": "The correct answer is: Emissions impose social costs that are not fully reflected in private decisions"
+  },
+  {
+    "id": "q-013",
+    "sourceQuiz": 3,
+    "sourceImage": [
+      "3_quiz_1part.png"
+    ],
+    "prompt": "Why is the statement \"automation destroys jobs\" incomplete?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Automation always reduces aggregate demand"
+      },
+      {
+        "id": "b",
+        "text": "Automation only creates jobs if wages fall"
+      },
+      {
+        "id": "c",
+        "text": "Automation can destroy some jobs while also creating new tasks and new sources of demand"
+      },
+      {
+        "id": "d",
+        "text": "Automation destroys jobs and never creates new ones"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctAnswerText": "Automation can destroy some jobs while also creating new tasks and new sources of demand",
+    "explanation": "The correct answer is: Automation can destroy some jobs while also creating new tasks and new sources of demand"
+  },
+  {
+    "id": "q-014",
+    "sourceQuiz": 3,
+    "sourceImage": [
+      "3_quiz_1part.png"
+    ],
+    "prompt": "To keep capital per effective worker constant when depreciation is delta, technological progress is g_A, and labour-force growth is g_N, investment must satisfy:",
+    "options": [
+      {
+        "id": "a",
+        "text": "I = (delta + g_A + g_N)K"
+      },
+      {
+        "id": "b",
+        "text": "I = (delta + g_A)K"
+      },
+      {
+        "id": "c",
+        "text": "I = (delta + g_N)K"
+      },
+      {
+        "id": "d",
+        "text": "I = g_A K"
+      }
+    ],
+    "correctOptionId": "a",
+    "correctAnswerText": "I = (delta + g_A + g_N)K",
+    "explanation": "The correct answer is: I = (delta + g_A + g_N)K"
+  },
+  {
+    "id": "q-015",
+    "sourceQuiz": 3,
+    "sourceImage": [
+      "3_quiz_1part.png"
+    ],
+    "prompt": "The Gini coefficient equals zero when:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Everyone has the same income"
+      },
+      {
+        "id": "b",
+        "text": "One individual has all the income"
+      },
+      {
+        "id": "c",
+        "text": "The Lorenz curve lies above the 45-degree line"
+      },
+      {
+        "id": "d",
+        "text": "Income shares do not change over time"
+      }
+    ],
+    "correctOptionId": "a",
+    "correctAnswerText": "Everyone has the same income",
+    "explanation": "The correct answer is: Everyone has the same income"
+  },
+  {
+    "id": "q-016",
+    "sourceQuiz": 3,
+    "sourceImage": [
+      "3_quiz_2part.png"
+    ],
+    "prompt": "One key reason institutions matter for long-run economic performance is that they affect:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Incentives to invest, innovate, and adopt new technologies"
+      },
+      {
+        "id": "b",
+        "text": "Returns to scale in production"
+      },
+      {
+        "id": "c",
+        "text": "National accounting identities"
+      },
+      {
+        "id": "d",
+        "text": "The definition of effective labour"
+      }
+    ],
+    "correctOptionId": "a",
+    "correctAnswerText": "Incentives to invest, innovate, and adopt new technologies",
+    "explanation": "The correct answer is: Incentives to invest, innovate, and adopt new technologies"
+  },
+  {
+    "id": "q-017",
+    "sourceQuiz": 3,
+    "sourceImage": [
+      "3_quiz_2part.png"
+    ],
+    "prompt": "Major new technologies often do not lead to immediate large increases in measured productivity mainly because:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Firms must reorganize production and make complementary investments, so diffusion takes time"
+      },
+      {
+        "id": "b",
+        "text": "Higher productivity mechanically reduces total output"
+      },
+      {
+        "id": "c",
+        "text": "New technologies affect consumption but not production"
+      },
+      {
+        "id": "d",
+        "text": "New technologies are typically mismeasured and therefore have no real effects"
+      }
+    ],
+    "correctOptionId": "a",
+    "correctAnswerText": "Firms must reorganize production and make complementary investments, so diffusion takes time",
+    "explanation": "The correct answer is: Firms must reorganize production and make complementary investments, so diffusion takes time"
+  },
+  {
+    "id": "q-018",
+    "sourceQuiz": 3,
+    "sourceImage": [
+      "3_quiz_2part.png"
+    ],
+    "prompt": "Countries that are far from the technological frontier can experience rapid growth mainly because they can:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Increase depreciation rates to raise investment"
+      },
+      {
+        "id": "b",
+        "text": "Increase saving rates to permanently raise growth"
+      },
+      {
+        "id": "c",
+        "text": "Adopt and adapt existing technologies developed elsewhere"
+      },
+      {
+        "id": "d",
+        "text": "Reduce population growth to raise output per worker growth"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctAnswerText": "Adopt and adapt existing technologies developed elsewhere",
+    "explanation": "The correct answer is: Adopt and adapt existing technologies developed elsewhere"
+  },
+  {
+    "id": "q-019",
+    "sourceQuiz": 3,
+    "sourceImage": [
+      "3_quiz_2part.png"
+    ],
+    "prompt": "Automation typically replaces:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Specific tasks within occupations"
+      },
+      {
+        "id": "b",
+        "text": "Entire occupations one-for-one"
+      },
+      {
+        "id": "c",
+        "text": "Only low-skill service jobs"
+      },
+      {
+        "id": "d",
+        "text": "Only high-skill abstract tasks"
+      }
+    ],
+    "correctOptionId": "a",
+    "correctAnswerText": "Specific tasks within occupations",
+    "explanation": "The correct answer is: Specific tasks within occupations"
+  },
+  {
+    "id": "q-020",
+    "sourceQuiz": 3,
+    "sourceImage": [
+      "3_quiz_2part.png"
+    ],
+    "prompt": "In a Solow model with technological progress at rate g_A and labour-force growth at rate g_N, what is the long-run growth rate of output per worker, Y/N?",
+    "options": [
+      {
+        "id": "a",
+        "text": "g_N"
+      },
+      {
+        "id": "b",
+        "text": "0"
+      },
+      {
+        "id": "c",
+        "text": "g_A + g_N"
+      },
+      {
+        "id": "d",
+        "text": "g_A"
+      }
+    ],
+    "correctOptionId": "d",
+    "correctAnswerText": "g_A",
+    "explanation": "The correct answer is: g_A"
+  },
+  {
+    "id": "q-021",
+    "sourceQuiz": 5,
+    "sourceImage": [
+      "5_quiz_1part.png"
+    ],
+    "prompt": "A key difficulty in identifying asset-price bubbles in real time is that:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bubbles can only occur in housing markets"
+      },
+      {
+        "id": "b",
+        "text": "Asset prices always equal fundamental values"
+      },
+      {
+        "id": "c",
+        "text": "Bubbles are defined by illegal behaviour"
+      },
+      {
+        "id": "d",
+        "text": "High prices may reflect either fundamentals or overly optimistic expectations"
+      }
+    ],
+    "correctOptionId": "d",
+    "correctAnswerText": "High prices may reflect either fundamentals or overly optimistic expectations",
+    "explanation": "The correct answer is: High prices may reflect either fundamentals or overly optimistic expectations"
+  },
+  {
+    "id": "q-022",
+    "sourceQuiz": 5,
+    "sourceImage": [
+      "5_quiz_1part.png"
+    ],
+    "prompt": "When the yield curve is upward sloping by more than can be explained by term premia alone, this typically indicates that markets expect:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Future short-term interest rates to be constant"
+      },
+      {
+        "id": "b",
+        "text": "Future short-term interest rates to be lower"
+      },
+      {
+        "id": "c",
+        "text": "Future short-term interest rates to be higher"
+      },
+      {
+        "id": "d",
+        "text": "Inflation to be zero at all maturities"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctAnswerText": "Future short-term interest rates to be higher",
+    "explanation": "The correct answer is: Future short-term interest rates to be higher"
+  },
+  {
+    "id": "q-023",
+    "sourceQuiz": 5,
+    "sourceImage": [
+      "5_quiz_1part.png"
+    ],
+    "prompt": "Holding expected future payments constant, an increase in interest rates causes the price of an existing bond to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Increase initially and then fall"
+      },
+      {
+        "id": "b",
+        "text": "Increase"
+      },
+      {
+        "id": "c",
+        "text": "Remain unchanged"
+      },
+      {
+        "id": "d",
+        "text": "Decrease"
+      }
+    ],
+    "correctOptionId": "d",
+    "correctAnswerText": "Decrease",
+    "explanation": "The correct answer is: Decrease"
+  },
+  {
+    "id": "q-024",
+    "sourceQuiz": 5,
+    "sourceImage": [
+      "5_quiz_1part.png"
+    ],
+    "prompt": "In the consumption framework, current consumption depends primarily on:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Expected future income only"
+      },
+      {
+        "id": "b",
+        "text": "Current income only"
+      },
+      {
+        "id": "c",
+        "text": "Total wealth, including human and non-human wealth"
+      },
+      {
+        "id": "d",
+        "text": "Past consumption levels"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctAnswerText": "Total wealth, including human and non-human wealth",
+    "explanation": "The correct answer is: Total wealth, including human and non-human wealth"
+  },
+  {
+    "id": "q-025",
+    "sourceQuiz": 5,
+    "sourceImage": [
+      "5_quiz_1part.png"
+    ],
+    "prompt": "Firms are more likely to invest when:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Current profits are low"
+      },
+      {
+        "id": "b",
+        "text": "The present value of expected future profits is high"
+      },
+      {
+        "id": "c",
+        "text": "Interest rates do not affect investment decisions"
+      },
+      {
+        "id": "d",
+        "text": "Depreciation is irrelevant"
+      }
+    ],
+    "correctOptionId": "b",
+    "correctAnswerText": "The present value of expected future profits is high",
+    "explanation": "The correct answer is: The present value of expected future profits is high"
+  },
+  {
+    "id": "q-026",
+    "sourceQuiz": 5,
+    "sourceImage": [
+      "5_quiz_2part.png"
+    ],
+    "prompt": "A stock price today is high mainly because markets expect:",
+    "options": [
+      {
+        "id": "a",
+        "text": "High past dividends"
+      },
+      {
+        "id": "b",
+        "text": "Permanently low inflation"
+      },
+      {
+        "id": "c",
+        "text": "High future dividends or lower future interest rates"
+      },
+      {
+        "id": "d",
+        "text": "Firms to reduce investment"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctAnswerText": "High future dividends or lower future interest rates",
+    "explanation": "The correct answer is: High future dividends or lower future interest rates"
+  },
+  {
+    "id": "q-027",
+    "sourceQuiz": 5,
+    "sourceImage": [
+      "5_quiz_2part.png"
+    ],
+    "prompt": "In the investment framework, a higher real interest rate reduces investment mainly by:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Increasing expected profits"
+      },
+      {
+        "id": "b",
+        "text": "Increasing the cost of holding capital (raising r + delta)"
+      },
+      {
+        "id": "c",
+        "text": "Reducing depreciation"
+      },
+      {
+        "id": "d",
+        "text": "Eliminating uncertainty about future profits"
+      }
+    ],
+    "correctOptionId": "b",
+    "correctAnswerText": "Increasing the cost of holding capital (raising r + delta)",
+    "explanation": "The correct answer is: Increasing the cost of holding capital (raising r + delta)"
+  },
+  {
+    "id": "q-028",
+    "sourceQuiz": 5,
+    "sourceImage": [
+      "5_quiz_2part.png"
+    ],
+    "prompt": "One reason investment is more volatile than consumption is that:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Investment reacts strongly to changes in expected future sales and profits"
+      },
+      {
+        "id": "b",
+        "text": "Capital depreciates instantaneously"
+      },
+      {
+        "id": "c",
+        "text": "Households do not smooth consumption"
+      },
+      {
+        "id": "d",
+        "text": "Consumption responds one-for-one to temporary income changes"
+      }
+    ],
+    "correctOptionId": "a",
+    "correctAnswerText": "Investment reacts strongly to changes in expected future sales and profits",
+    "explanation": "The correct answer is: Investment reacts strongly to changes in expected future sales and profits"
+  },
+  {
+    "id": "q-029",
+    "sourceQuiz": 5,
+    "sourceImage": [
+      "5_quiz_2part.png"
+    ],
+    "prompt": "If households experience a purely transitory increase in income, current consumption typically:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Increases one-for-one with income"
+      },
+      {
+        "id": "b",
+        "text": "Increases by less than income"
+      },
+      {
+        "id": "c",
+        "text": "Remains unchanged regardless of expectations"
+      },
+      {
+        "id": "d",
+        "text": "Increases by more than income"
+      }
+    ],
+    "correctOptionId": "b",
+    "correctAnswerText": "Increases by less than income",
+    "explanation": "The correct answer is: Increases by less than income"
+  },
+  {
+    "id": "q-030",
+    "sourceQuiz": 5,
+    "sourceImage": [
+      "5_quiz_2part.png"
+    ],
+    "prompt": "Holding the timing and size of payments fixed, the present discounted value (PDV) of a stream of future payments is higher when:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Payments are received further in the future"
+      },
+      {
+        "id": "b",
+        "text": "The discount rate is constant over time"
+      },
+      {
+        "id": "c",
+        "text": "The discount rate is lower"
+      },
+      {
+        "id": "d",
+        "text": "The discount rate is higher"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctAnswerText": "The discount rate is lower",
+    "explanation": "The correct answer is: The discount rate is lower"
+  },
+  {
+    "id": "q-031",
+    "sourceQuiz": 7,
+    "sourceImage": [
+      "7_quiz_1part.png"
+    ],
+    "prompt": "Let the nominal exchange rate be defined as E = units of foreign currency per 1 unit of domestic currency. Under this definition, an appreciation of the domestic currency means that:",
+    "options": [
+      {
+        "id": "a",
+        "text": "E decreases"
+      },
+      {
+        "id": "b",
+        "text": "Net exports must increase immediately"
+      },
+      {
+        "id": "c",
+        "text": "E increases"
+      },
+      {
+        "id": "d",
+        "text": "E remains constant"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctAnswerText": "E increases",
+    "explanation": "The correct answer is: E increases"
+  },
+  {
+    "id": "q-032",
+    "sourceQuiz": 7,
+    "sourceImage": [
+      "7_quiz_1part.png"
+    ],
+    "prompt": "A commonly used simple measure of goods-market openness is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "NX / IM"
+      },
+      {
+        "id": "b",
+        "text": "(X + IM) / Y"
+      },
+      {
+        "id": "c",
+        "text": "(X - IM) / Y"
+      },
+      {
+        "id": "d",
+        "text": "IM / X"
+      }
+    ],
+    "correctOptionId": "b",
+    "correctAnswerText": "(X + IM) / Y",
+    "explanation": "The correct answer is: (X + IM) / Y"
+  },
+  {
+    "id": "q-033",
+    "sourceQuiz": 7,
+    "sourceImage": [
+      "7_quiz_1part.png"
+    ],
+    "prompt": "Under uncovered interest parity (UIP), if the domestic interest rate is higher than the foreign interest rate, then (all else equal) investors must expect the domestic currency to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Appreciate in expectation"
+      },
+      {
+        "id": "b",
+        "text": "Remain unchanged in expectation"
+      },
+      {
+        "id": "c",
+        "text": "Generate a guaranteed arbitrage profit"
+      },
+      {
+        "id": "d",
+        "text": "Depreciate in expectation"
+      }
+    ],
+    "correctOptionId": "d",
+    "correctAnswerText": "Depreciate in expectation",
+    "explanation": "The correct answer is: Depreciate in expectation"
+  },
+  {
+    "id": "q-034",
+    "sourceQuiz": 7,
+    "sourceImage": [
+      "7_quiz_1part.png"
+    ],
+    "prompt": "Exports of goods and services can exceed GDP because:",
+    "options": [
+      {
+        "id": "a",
+        "text": "A country with a trade surplus must have exports greater than GDP"
+      },
+      {
+        "id": "b",
+        "text": "Exports are measured in nominal terms, while GDP is always measured in real terms"
+      },
+      {
+        "id": "c",
+        "text": "GDP excludes services, so exports can be larger than GDP"
+      },
+      {
+        "id": "d",
+        "text": "Exports are recorded as gross shipments and may include imported intermediate inputs, while GDP measures domestic value added"
+      }
+    ],
+    "correctOptionId": "d",
+    "correctAnswerText": "Exports are recorded as gross shipments and may include imported intermediate inputs, while GDP measures domestic value added",
+    "explanation": "The correct answer is: Exports are recorded as gross shipments and may include imported intermediate inputs, while GDP measures domestic value added"
+  },
+  {
+    "id": "q-035",
+    "sourceQuiz": 7,
+    "sourceImage": [
+      "7_quiz_1part.png"
+    ],
+    "prompt": "Suppose the nominal exchange rate is constant over the year. Domestic prices rise faster than foreign prices. What happens to the competitiveness of domestic goods?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The effect cannot be determined without knowing the trade balance"
+      },
+      {
+        "id": "b",
+        "text": "Domestic goods become less competitive"
+      },
+      {
+        "id": "c",
+        "text": "Domestic goods become more competitive"
+      },
+      {
+        "id": "d",
+        "text": "Competitiveness remains unchanged"
+      }
+    ],
+    "correctOptionId": "b",
+    "correctAnswerText": "Domestic goods become less competitive",
+    "explanation": "The correct answer is: Domestic goods become less competitive"
+  },
+  {
+    "id": "q-036",
+    "sourceQuiz": 9,
+    "sourceImage": [
+      "9_quiz_1part.png"
+    ],
+    "prompt": "Imports IM depend on domestic income Y and the real exchange rate e. Which change unambiguously increases imports?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Y falls and e rises (real appreciation)"
+      },
+      {
+        "id": "b",
+        "text": "Y rises and e rises (real appreciation)"
+      },
+      {
+        "id": "c",
+        "text": "Y falls and e falls (real depreciation)"
+      },
+      {
+        "id": "d",
+        "text": "Y rises and e falls (real depreciation)"
+      }
+    ],
+    "correctOptionId": "b",
+    "correctAnswerText": "Y rises and e rises (real appreciation)",
+    "explanation": "The correct answer is: Y rises and e rises (real appreciation)"
+  },
+  {
+    "id": "q-037",
+    "sourceQuiz": 9,
+    "sourceImage": [
+      "9_quiz_1part.png"
+    ],
+    "prompt": "Hold i* and E^e fixed. If the domestic interest rate i increases, UIP implies that E must:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rise"
+      },
+      {
+        "id": "b",
+        "text": "Remain unchanged"
+      },
+      {
+        "id": "c",
+        "text": "Become indeterminate"
+      },
+      {
+        "id": "d",
+        "text": "Fall"
+      }
+    ],
+    "correctOptionId": "a",
+    "correctAnswerText": "Rise",
+    "explanation": "The correct answer is: Rise"
+  },
+  {
+    "id": "q-038",
+    "sourceQuiz": 9,
+    "sourceImage": [
+      "9_quiz_1part.png"
+    ],
+    "prompt": "A real depreciation can improve net exports through a competitiveness (quantity) channel, but it can also raise the import bill in domestic-goods terms. Which condition makes an improvement in NX more likely?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Export and import quantities barely respond to relative-price changes."
+      },
+      {
+        "id": "b",
+        "text": "Export and import quantities respond strongly to relative-price changes."
+      },
+      {
+        "id": "c",
+        "text": "Foreign income Y* must be constant."
+      },
+      {
+        "id": "d",
+        "text": "Domestic income Y must be constant."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctAnswerText": "Export and import quantities respond strongly to relative-price changes.",
+    "explanation": "The correct answer is: Export and import quantities respond strongly to relative-price changes."
+  },
+  {
+    "id": "q-039",
+    "sourceQuiz": 9,
+    "sourceImage": [
+      "9_quiz_1part.png"
+    ],
+    "prompt": "Net exports are NX = X - IM / e. Treating NX as a function NX(Y, Y*, e), which sign pattern is correct?",
+    "options": [
+      {
+        "id": "a",
+        "text": "(+, +, -)"
+      },
+      {
+        "id": "b",
+        "text": "(+, -, +)"
+      },
+      {
+        "id": "c",
+        "text": "(-, +, -)"
+      },
+      {
+        "id": "d",
+        "text": "(-, +, +)"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctAnswerText": "(-, +, -)",
+    "explanation": "The correct answer is: (-, +, -)"
+  },
+  {
+    "id": "q-040",
+    "sourceQuiz": 9,
+    "sourceImage": [
+      "9_quiz_1part.png"
+    ],
+    "prompt": "In the short-run benchmark, which pair of assumptions is imposed?",
+    "options": [
+      {
+        "id": "a",
+        "text": "P = P* = 1 so e = E, and pi^e = 0 so r = i"
+      },
+      {
+        "id": "b",
+        "text": "P = P* = 1 so e = E, and pi^e = 0 so r = 0"
+      },
+      {
+        "id": "c",
+        "text": "P = P* = 0 so e = E, and pi^e = 1 so r = i - 1"
+      },
+      {
+        "id": "d",
+        "text": "P = P* = 1 so e = 1, and pi^e = 0 so r = 0"
+      }
+    ],
+    "correctOptionId": "a",
+    "correctAnswerText": "P = P* = 1 so e = E, and pi^e = 0 so r = i",
+    "explanation": "The correct answer is: P = P* = 1 so e = E, and pi^e = 0 so r = i"
+  },
+  {
+    "id": "q-041",
+    "sourceQuiz": 9,
+    "sourceImage": [
+      "9_quiz_2part.png"
+    ],
+    "prompt": "A country credibly pegs the exchange rate at E = Ebar, and markets expect E^e = Ebar. What must hold for the domestic interest rate i?",
+    "options": [
+      {
+        "id": "a",
+        "text": "i can be chosen independently of i*"
+      },
+      {
+        "id": "b",
+        "text": "i < i*"
+      },
+      {
+        "id": "c",
+        "text": "i = i*"
+      },
+      {
+        "id": "d",
+        "text": "i > i*"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctAnswerText": "i = i*",
+    "explanation": "The correct answer is: i = i*"
+  },
+  {
+    "id": "q-042",
+    "sourceQuiz": 9,
+    "sourceImage": [
+      "9_quiz_2part.png"
+    ],
+    "prompt": "Uncovered interest parity implies (1 + i) = (1 + i*)(E / E^e). Solving for E gives:",
+    "options": [
+      {
+        "id": "a",
+        "text": "E = ((1 + i) / (1 + i*)) (1 / E^e)"
+      },
+      {
+        "id": "b",
+        "text": "E = ((1 + i) / (1 + i*)) E^e"
+      },
+      {
+        "id": "c",
+        "text": "E = (1 + i)(1 + i*) E^e"
+      },
+      {
+        "id": "d",
+        "text": "E = ((1 + i*) / (1 + i)) E^e"
+      }
+    ],
+    "correctOptionId": "b",
+    "correctAnswerText": "E = ((1 + i) / (1 + i*)) E^e",
+    "explanation": "The correct answer is: E = ((1 + i) / (1 + i*)) E^e"
+  },
+  {
+    "id": "q-043",
+    "sourceQuiz": 9,
+    "sourceImage": [
+      "9_quiz_2part.png"
+    ],
+    "prompt": "Let Y_(TB) be the level of output at which trade is balanced (NX = 0). If the economy produces Y > Y_(TB), what does this imply?",
+    "options": [
+      {
+        "id": "a",
+        "text": "NX > 0 (trade surplus)"
+      },
+      {
+        "id": "b",
+        "text": "NX = 0 (balanced trade)"
+      },
+      {
+        "id": "c",
+        "text": "NX < 0 (trade deficit)"
+      },
+      {
+        "id": "d",
+        "text": "The sign of NX cannot be inferred from Y relative to Y_(TB)"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctAnswerText": "NX < 0 (trade deficit)",
+    "explanation": "The correct answer is: NX < 0 (trade deficit)"
+  },
+  {
+    "id": "q-044",
+    "sourceQuiz": 9,
+    "sourceImage": [
+      "9_quiz_2part.png"
+    ],
+    "prompt": "Assume the central bank keeps the policy rate fixed at i = ibar (and i* and E^e are unchanged). If government spending increases, which combination is implied?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Y rises, E unchanged, NX falls"
+      },
+      {
+        "id": "b",
+        "text": "Y falls, E rises, NX falls"
+      },
+      {
+        "id": "c",
+        "text": "Y unchanged, E falls, NX rises"
+      },
+      {
+        "id": "d",
+        "text": "Y rises, E rises, NX rises"
+      }
+    ],
+    "correctOptionId": "a",
+    "correctAnswerText": "Y rises, E unchanged, NX falls",
+    "explanation": "The correct answer is: Y rises, E unchanged, NX falls"
+  },
+  {
+    "id": "q-045",
+    "sourceQuiz": 9,
+    "sourceImage": [
+      "9_quiz_2part.png"
+    ],
+    "prompt": "Domestic demand is DD = C + I + G. The demand for domestic goods adjusts domestic demand for trade flows. Which expression is correct?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Z = DD + X - IM / e"
+      },
+      {
+        "id": "b",
+        "text": "Z = DD - X + IM / e"
+      },
+      {
+        "id": "c",
+        "text": "DD = C + I + G + X - IM / e"
+      },
+      {
+        "id": "d",
+        "text": "DD = C + I + G + X - IM"
+      }
+    ],
+    "correctOptionId": "a",
+    "correctAnswerText": "Z = DD + X - IM / e",
+    "explanation": "The correct answer is: Z = DD + X - IM / e"
+  },
+  {
+    "id": "q-046",
+    "sourceQuiz": 11,
+    "sourceImage": [
+      "11_quiz_1part.png"
+    ],
+    "prompt": "Which of the following is not a main source of uncertainty in policy transmission?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Uncertainty about whether accounting identities like Y = C + I + G + X - IM hold"
+      },
+      {
+        "id": "b",
+        "text": "Uncertainty about lags (timing) between policy and outcomes"
+      },
+      {
+        "id": "c",
+        "text": "Uncertainty about the size of multipliers and the strength of channels"
+      },
+      {
+        "id": "d",
+        "text": "Uncertainty about diagnosis (e.g., whether unemployment is cyclical or the natural rate has shifted)"
+      }
+    ],
+    "correctOptionId": "a",
+    "correctAnswerText": "Uncertainty about whether accounting identities like Y = C + I + G + X - IM hold",
+    "explanation": "The correct answer is: Uncertainty about whether accounting identities like Y = C + I + G + X - IM hold"
+  },
+  {
+    "id": "q-047",
+    "sourceQuiz": 11,
+    "sourceImage": [
+      "11_quiz_1part.png"
+    ],
+    "prompt": "Which situation best matches a crisis mechanism driven by persistent real overvaluation under a fixed exchange rate?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A strong improvement in competitiveness and a current-account surplus"
+      },
+      {
+        "id": "b",
+        "text": "A permanent decrease in the natural level of output Y_n that raises domestic competitiveness"
+      },
+      {
+        "id": "c",
+        "text": "A sudden increase in foreign output Y* that raises exports"
+      },
+      {
+        "id": "d",
+        "text": "A persistent real overvaluation (high e) that reduces competitiveness and worsens the current account"
+      }
+    ],
+    "correctOptionId": "d",
+    "correctAnswerText": "A persistent real overvaluation (high e) that reduces competitiveness and worsens the current account",
+    "explanation": "The correct answer is: A persistent real overvaluation (high e) that reduces competitiveness and worsens the current account"
+  },
+  {
+    "id": "q-048",
+    "sourceQuiz": 11,
+    "sourceImage": [
+      "11_quiz_1part.png"
+    ],
+    "prompt": "Suppose a country starts with an overvalued real exchange rate (too high e) under a credible peg E = Ebar. In the medium run, the real exchange rate must fall (a real depreciation). Under a peg, the most direct channel for that medium-run real depreciation is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "A rise in E (nominal appreciation)"
+      },
+      {
+        "id": "b",
+        "text": "A fall in E (nominal depreciation)"
+      },
+      {
+        "id": "c",
+        "text": "An increase in P / P* (domestic inflation higher than abroad)"
+      },
+      {
+        "id": "d",
+        "text": "A fall in P / P* (domestic prices/inflation lower than abroad)"
+      }
+    ],
+    "correctOptionId": "d",
+    "correctAnswerText": "A fall in P / P* (domestic prices/inflation lower than abroad)",
+    "explanation": "The correct answer is: A fall in P / P* (domestic prices/inflation lower than abroad)"
+  },
+  {
+    "id": "q-049",
+    "sourceQuiz": 11,
+    "sourceImage": [
+      "11_quiz_1part.png"
+    ],
+    "prompt": "Consider the process of adjustment toward the medium run. Which statement best matches the main adjustment channel under a flexible exchange-rate regime versus a credible peg?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Flexible: mainly through the nominal exchange rate E; Peg: mainly through relative prices P / P*"
+      },
+      {
+        "id": "b",
+        "text": "Flexible: mainly through output Y; Peg: mainly through foreign output Y*"
+      },
+      {
+        "id": "c",
+        "text": "Flexible: mainly through relative prices P / P*; Peg: mainly through the nominal exchange rate E"
+      },
+      {
+        "id": "d",
+        "text": "Flexible and peg regimes use the same main adjustment channel in the medium run."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctAnswerText": "Flexible: mainly through the nominal exchange rate E; Peg: mainly through relative prices P / P*",
+    "explanation": "The correct answer is: Flexible: mainly through the nominal exchange rate E; Peg: mainly through relative prices P / P*"
+  },
+  {
+    "id": "q-050",
+    "sourceQuiz": 11,
+    "sourceImage": [
+      "11_quiz_1part.png"
+    ],
+    "prompt": "Which arrangement typically implies the strongest commitment to a fixed exchange rate and therefore the least monetary policy autonomy?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dollarisation / euroisation"
+      },
+      {
+        "id": "b",
+        "text": "Soft peg"
+      },
+      {
+        "id": "c",
+        "text": "Currency board"
+      },
+      {
+        "id": "d",
+        "text": "Hard peg (but still a domestic currency)"
+      }
+    ],
+    "correctOptionId": "a",
+    "correctAnswerText": "Dollarisation / euroisation",
+    "explanation": "The correct answer is: Dollarisation / euroisation"
+  },
+  {
+    "id": "q-051",
+    "sourceQuiz": 11,
+    "sourceImage": [
+      "11_quiz_2part.png"
+    ],
+    "prompt": "Why can a strict balanced-budget rule be harmful?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It guarantees that public debt always rises."
+      },
+      {
+        "id": "b",
+        "text": "It increases the credibility of monetary policy but not fiscal policy."
+      },
+      {
+        "id": "c",
+        "text": "It can force fiscal tightening in recessions (when revenues fall and spending needs rise), undermining automatic stabilisers and deepening downturns."
+      },
+      {
+        "id": "d",
+        "text": "It forces fiscal policy to be countercyclical in recessions."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctAnswerText": "It can force fiscal tightening in recessions (when revenues fall and spending needs rise), undermining automatic stabilisers and deepening downturns.",
+    "explanation": "The correct answer is: It can force fiscal tightening in recessions (when revenues fall and spending needs rise), undermining automatic stabilisers and deepening downturns."
+  },
+  {
+    "id": "q-052",
+    "sourceQuiz": 11,
+    "sourceImage": [
+      "11_quiz_2part.png"
+    ],
+    "prompt": "Which statement best describes the distinction between strict rules and better institutions for establishing credibility?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Strict rules always dominate better institutions because they fully eliminate uncertainty."
+      },
+      {
+        "id": "b",
+        "text": "Better institutions are unnecessary if the government announces its goals clearly."
+      },
+      {
+        "id": "c",
+        "text": "Strict rules increase flexibility relative to discretion."
+      },
+      {
+        "id": "d",
+        "text": "Better institutions can improve credibility while preserving flexibility; overly tight rules may reduce the ability to stabilise the economy."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctAnswerText": "Better institutions can improve credibility while preserving flexibility; overly tight rules may reduce the ability to stabilise the economy.",
+    "explanation": "The correct answer is: Better institutions can improve credibility while preserving flexibility; overly tight rules may reduce the ability to stabilise the economy."
+  },
+  {
+    "id": "q-053",
+    "sourceQuiz": 11,
+    "sourceImage": [
+      "11_quiz_2part.png"
+    ],
+    "prompt": "Which statement best captures the key medium-run comparison between a fixed nominal exchange rate (peg) and a flexible exchange rate (float)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Under a peg, medium-run output is always higher than under a float."
+      },
+      {
+        "id": "b",
+        "text": "In the medium run, the economy converges to different natural output levels depending on the exchange-rate regime."
+      },
+      {
+        "id": "c",
+        "text": "Under a float, the real exchange rate cannot change in the medium run."
+      },
+      {
+        "id": "d",
+        "text": "In the medium run, the economy converges to the same output and real exchange rate under a peg or a float; the short-run adjustment paths differ."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctAnswerText": "In the medium run, the economy converges to the same output and real exchange rate under a peg or a float; the short-run adjustment paths differ.",
+    "explanation": "The correct answer is: In the medium run, the economy converges to the same output and real exchange rate under a peg or a float; the short-run adjustment paths differ."
+  },
+  {
+    "id": "q-054",
+    "sourceQuiz": 11,
+    "sourceImage": [
+      "11_quiz_2part.png"
+    ],
+    "prompt": "In the time-inconsistency logic, why can a lack of commitment lead to worse outcomes than credible commitment?",
+    "options": [
+      {
+        "id": "a",
+        "text": "With commitment, unemployment becomes permanently zero."
+      },
+      {
+        "id": "b",
+        "text": "With commitment, policymakers can always generate surprise inflation."
+      },
+      {
+        "id": "c",
+        "text": "Without commitment, policymakers cannot change inflation."
+      },
+      {
+        "id": "d",
+        "text": "Without commitment, private agents anticipate the future temptation to deviate, so expectations adjust and the intended benefits of surprise inflation disappear."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctAnswerText": "Without commitment, private agents anticipate the future temptation to deviate, so expectations adjust and the intended benefits of surprise inflation disappear.",
+    "explanation": "The correct answer is: Without commitment, private agents anticipate the future temptation to deviate, so expectations adjust and the intended benefits of surprise inflation disappear."
+  },
+  {
+    "id": "q-055",
+    "sourceQuiz": 11,
+    "sourceImage": [
+      "11_quiz_2part.png"
+    ],
+    "prompt": "What is the main mechanism by which greater central bank independence can reduce inflation?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It directly lowers the natural rate of unemployment u_n."
+      },
+      {
+        "id": "b",
+        "text": "It guarantees permanently higher output growth."
+      },
+      {
+        "id": "c",
+        "text": "It eliminates all supply shocks."
+      },
+      {
+        "id": "d",
+        "text": "It makes low-inflation announcements more credible, anchoring expectations and reducing the incentive for surprise inflation."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctAnswerText": "It makes low-inflation announcements more credible, anchoring expectations and reducing the incentive for surprise inflation.",
+    "explanation": "The correct answer is: It makes low-inflation announcements more credible, anchoring expectations and reducing the incentive for surprise inflation."
+  },
+  {
+    "id": "q-056",
+    "sourceQuiz": 13,
+    "sourceImage": [
+      "13_quiz_1part.png"
+    ],
+    "prompt": "Which set of features best describes an inflation-targeting framework?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A constant growth rate of the monetary base as the sole objective; no announcements about inflation."
+      },
+      {
+        "id": "b",
+        "text": "A permanent zero inflation target with no concern for output fluctuations."
+      },
+      {
+        "id": "c",
+        "text": "A fixed exchange rate used as the nominal anchor; policy-rate decisions set to keep the nominal exchange rate constant; no role for forecasts."
+      },
+      {
+        "id": "d",
+        "text": "An explicit inflation objective; policy-rate decisions aimed at returning inflation to target over time; forecast-based decisions; transparency; flexibility about output stabilisation."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctAnswerText": "An explicit inflation objective; policy-rate decisions aimed at returning inflation to target over time; forecast-based decisions; transparency; flexibility about output stabilisation.",
+    "explanation": "The correct answer is: An explicit inflation objective; policy-rate decisions aimed at returning inflation to target over time; forecast-based decisions; transparency; flexibility about output stabilisation."
+  },
+  {
+    "id": "q-057",
+    "sourceQuiz": 13,
+    "sourceImage": [
+      "13_quiz_1part.png"
+    ],
+    "prompt": "Holding spending other than interest payments and taxes (net of transfers) unchanged, which change increases the total deficit but leaves the primary deficit unchanged?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A one-off increase in government purchases (excluding interest payments), financed by issuing new debt"
+      },
+      {
+        "id": "b",
+        "text": "A rise in government purchases (excluding interest payments)"
+      },
+      {
+        "id": "c",
+        "text": "A fall in taxes (net of transfers)"
+      },
+      {
+        "id": "d",
+        "text": "A higher interest rate on existing government debt"
+      }
+    ],
+    "correctOptionId": "d",
+    "correctAnswerText": "A higher interest rate on existing government debt",
+    "explanation": "The correct answer is: A higher interest rate on existing government debt"
+  },
+  {
+    "id": "q-058",
+    "sourceQuiz": 13,
+    "sourceImage": [
+      "13_quiz_1part.png"
+    ],
+    "prompt": "With unchanged tax and spending rules, output returns from below potential back to potential. What happens to the cyclical component of the deficit?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It rises because output is higher."
+      },
+      {
+        "id": "b",
+        "text": "It falls toward zero; what remains is the structural (cyclically adjusted) component."
+      },
+      {
+        "id": "c",
+        "text": "It becomes permanently larger because the debt stock is higher."
+      },
+      {
+        "id": "d",
+        "text": "It is unchanged because the deficit is defined independently of the business cycle."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctAnswerText": "It falls toward zero; what remains is the structural (cyclically adjusted) component.",
+    "explanation": "The correct answer is: It falls toward zero; what remains is the structural (cyclically adjusted) component."
+  },
+  {
+    "id": "q-059",
+    "sourceQuiz": 13,
+    "sourceImage": [
+      "13_quiz_1part.png"
+    ],
+    "prompt": "Why can targeting a fixed growth rate of money lead to unstable outcomes for interest rates and activity?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Because inflation is unrelated to money in the long run."
+      },
+      {
+        "id": "b",
+        "text": "Because the policy rate is mechanically fixed under money targeting."
+      },
+      {
+        "id": "c",
+        "text": "Because banks cannot create deposits when interest rates change."
+      },
+      {
+        "id": "d",
+        "text": "Shifts in money demand can make the relationship between money, interest rates, and inflation unreliable."
+      }
+    ],
+    "correctOptionId": "d",
+    "correctAnswerText": "Shifts in money demand can make the relationship between money, interest rates, and inflation unreliable.",
+    "explanation": "The correct answer is: Shifts in money demand can make the relationship between money, interest rates, and inflation unreliable."
+  },
+  {
+    "id": "q-060",
+    "sourceQuiz": 13,
+    "sourceImage": [
+      "13_quiz_1part.png"
+    ],
+    "prompt": "Which policy is designed to reduce systemic risk by directly limiting leverage in a specific market (such as housing), rather than by changing the policy interest rate?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Deposit insurance that protects small depositors"
+      },
+      {
+        "id": "b",
+        "text": "Emergency liquidity lending to solvent institutions (lender of last resort)"
+      },
+      {
+        "id": "c",
+        "text": "A cap on loan-to-value (LTV) ratios for mortgages"
+      },
+      {
+        "id": "d",
+        "text": "A promise to keep inflation at exactly zero permanently"
+      }
+    ],
+    "correctOptionId": "c",
+    "correctAnswerText": "A cap on loan-to-value (LTV) ratios for mortgages",
+    "explanation": "The correct answer is: A cap on loan-to-value (LTV) ratios for mortgages"
+  },
+  {
+    "id": "q-061",
+    "sourceQuiz": 13,
+    "sourceImage": [
+      "13_quiz_2part.png"
+    ],
+    "prompt": "When inflation rises above target, why does stabilising inflation typically require raising the nominal policy rate by more than the increase in inflation?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To increase the real interest rate and reduce spending, helping bring inflation back down."
+      },
+      {
+        "id": "b",
+        "text": "Because raising the nominal rate changes potential output directly."
+      },
+      {
+        "id": "c",
+        "text": "Because unemployment is fixed at its natural rate by assumption."
+      },
+      {
+        "id": "d",
+        "text": "To keep the real interest rate unchanged when inflation rises."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctAnswerText": "To increase the real interest rate and reduce spending, helping bring inflation back down.",
+    "explanation": "The correct answer is: To increase the real interest rate and reduce spending, helping bring inflation back down."
+  },
+  {
+    "id": "q-062",
+    "sourceQuiz": 13,
+    "sourceImage": [
+      "13_quiz_2part.png"
+    ],
+    "prompt": "Which statement best describes how government debt changes over time?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Debt rises when the government runs a primary deficit and/or must pay interest on existing debt."
+      },
+      {
+        "id": "b",
+        "text": "Debt cannot rise if taxes (net of transfers) equal government spending excluding interest payments."
+      },
+      {
+        "id": "c",
+        "text": "Debt rises only when the government runs a primary deficit; interest payments never require issuing new debt."
+      },
+      {
+        "id": "d",
+        "text": "Debt rises only when the policy interest rate increases; otherwise the debt stock is unchanged."
+      }
+    ],
+    "correctOptionId": "a",
+    "correctAnswerText": "Debt rises when the government runs a primary deficit and/or must pay interest on existing debt.",
+    "explanation": "The correct answer is: Debt rises when the government runs a primary deficit and/or must pay interest on existing debt."
+  },
+  {
+    "id": "q-063",
+    "sourceQuiz": 13,
+    "sourceImage": [
+      "13_quiz_2part.png"
+    ],
+    "prompt": "A country has high debt. Investors begin to fear default, and the interest rate on government borrowing rises. Which mechanism can make these default fears self-fulfilling?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A higher interest rate automatically increases growth, so debt becomes easier to sustain."
+      },
+      {
+        "id": "b",
+        "text": "A higher interest rate raises interest payments, making required fiscal adjustment larger, which can increase default risk further."
+      },
+      {
+        "id": "c",
+        "text": "A higher interest rate reduces the debt stock immediately, so default risk disappears."
+      },
+      {
+        "id": "d",
+        "text": "A higher interest rate lowers taxes, so the primary balance improves automatically."
+      }
+    ],
+    "correctOptionId": "b",
+    "correctAnswerText": "A higher interest rate raises interest payments, making required fiscal adjustment larger, which can increase default risk further.",
+    "explanation": "The correct answer is: A higher interest rate raises interest payments, making required fiscal adjustment larger, which can increase default risk further."
+  },
+  {
+    "id": "q-064",
+    "sourceQuiz": 13,
+    "sourceImage": [
+      "13_quiz_2part.png"
+    ],
+    "prompt": "The benchmark proposition that private saving offsets a deficit one-for-one relies on strong assumptions. Which assumption below is essential for that benchmark to hold?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The government always keeps the debt-to-GDP ratio constant."
+      },
+      {
+        "id": "b",
+        "text": "The interest rate is always equal to the growth rate."
+      },
+      {
+        "id": "c",
+        "text": "Households are not liquidity constrained and can adjust saving freely."
+      },
+      {
+        "id": "d",
+        "text": "After a deficit today, the government never raises future taxes."
+      }
+    ],
+    "correctOptionId": "c",
+    "correctAnswerText": "Households are not liquidity constrained and can adjust saving freely.",
+    "explanation": "The correct answer is: Households are not liquidity constrained and can adjust saving freely."
+  },
+  {
+    "id": "q-065",
+    "sourceQuiz": 13,
+    "sourceImage": [
+      "13_quiz_2part.png"
+    ],
+    "prompt": "The policy rate is constrained near zero. The central bank wants to lower longer-term borrowing rates mainly by reducing term premia via portfolio-balance effects. Which policy tool best fits this description?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Macroprudential regulation (e.g., limits on leverage)"
+      },
+      {
+        "id": "b",
+        "text": "Forward guidance (commitment about the future path of short-term rates)"
+      },
+      {
+        "id": "c",
+        "text": "Credit easing (targeted interventions in specific credit markets)"
+      },
+      {
+        "id": "d",
+        "text": "Quantitative easing (large-scale asset purchases)"
+      }
+    ],
+    "correctOptionId": "d",
+    "correctAnswerText": "Quantitative easing (large-scale asset purchases)",
+    "explanation": "The correct answer is: Quantitative easing (large-scale asset purchases)"
+  }
+]

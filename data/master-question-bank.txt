@@ -1,0 +1,1364 @@
+Question ID: q-001
+Source Quiz: 1
+Source Image(s): 1_quiz_1part.png
+
+Question:
+Two countries have the same output per worker, but Country A has a lower output per capita than Country B. A likely reason is that Country A has:
+
+Answers:
+[a] Higher participation/employment rate (more workers per person)
+[b] Faster technological progress
+[c] Higher capital per worker
+[d] Lower participation/employment rate (fewer workers per person)
+
+Correct Answer:
+[d] Lower participation/employment rate (fewer workers per person)
+
+Explanation:
+The correct answer is: Lower participation/employment rate (fewer workers per person)
+
+--------------------------------------------------
+
+Question ID: q-002
+Source Quiz: 1
+Source Image(s): 1_quiz_1part.png
+
+Question:
+The golden-rule level of capital is defined as the steady-state capital level that:
+
+Answers:
+[a] Makes the saving rate equal to zero
+[b] Maximizes steady-state output per worker
+[c] Maximizes steady-state consumption per worker
+[d] Minimizes depreciation per worker
+
+Correct Answer:
+[c] Maximizes steady-state consumption per worker
+
+Explanation:
+The correct answer is: Maximizes steady-state consumption per worker
+
+--------------------------------------------------
+
+Question ID: q-003
+Source Quiz: 1
+Source Image(s): 1_quiz_1part.png
+
+Question:
+Sustained long-run economic growth is crucial primarily because it:
+
+Answers:
+[a] Leads to very large differences in living standards over long horizons.
+[b] Eliminates the need for redistribution and social policy.
+[c] Explains short-run business cycle fluctuations.
+[d] Ensures that income differences across countries remain small.
+
+Correct Answer:
+[a] Leads to very large differences in living standards over long horizons.
+
+Explanation:
+The correct answer is: Leads to very large differences in living standards over long horizons.
+
+--------------------------------------------------
+
+Question ID: q-004
+Source Quiz: 1
+Source Image(s): 1_quiz_1part.png
+
+Question:
+In the Solow model with depreciation rate delta, the law of motion for capital is:
+
+Answers:
+[a] K_(t+1) = (1 - delta)K_t + I_t
+[b] K_(t+1) = K_t + delta K_t + I_t
+[c] K_(t+1) = (1 + delta)K_t - I_t
+[d] K_(t+1) = I_t - delta
+
+Correct Answer:
+[a] K_(t+1) = (1 - delta)K_t + I_t
+
+Explanation:
+The correct answer is: K_(t+1) = (1 - delta)K_t + I_t
+
+--------------------------------------------------
+
+Question ID: q-005
+Source Quiz: 1
+Source Image(s): 1_quiz_1part.png
+
+Question:
+"Poorer countries tend to grow faster than richer countries after controlling for saving rates, population growth, and institutions." This statement is best described as:
+
+Answers:
+[a] Absolute (unconditional) convergence
+[b] Conditional convergence
+[c] Divergence
+[d] The golden rule
+
+Correct Answer:
+[b] Conditional convergence
+
+Explanation:
+The correct answer is: Conditional convergence
+
+--------------------------------------------------
+
+Question ID: q-006
+Source Quiz: 1
+Source Image(s): 1_quiz_2part.png
+
+Question:
+On a graph with the vertical axis in logs, a country's real GDP per capita series appears as a straight line with a constant slope. This most directly implies:
+
+Answers:
+[a] GDP per capita grows at an increasing percentage rate
+[b] GDP per capita grows at a constant percentage rate
+[c] GDP per capita fluctuates randomly around a trend with zero growth
+[d] GDP per capita is constant over time
+
+Correct Answer:
+[b] GDP per capita grows at a constant percentage rate
+
+Explanation:
+The correct answer is: GDP per capita grows at a constant percentage rate
+
+--------------------------------------------------
+
+Question ID: q-007
+Source Quiz: 1
+Source Image(s): 1_quiz_2part.png
+
+Question:
+In the Solow model without technological progress (and constant population/employment), a permanent increase in the saving rate s:
+
+Answers:
+[a] Has no effect on either the long-run level or growth rate of output per worker
+[b] Permanently increases the long-run growth rate of output per worker
+[c] Permanently decreases the long-run growth rate of output per worker
+[d] Has no effect on the long-run growth rate of output per worker, but raises its long-run level
+
+Correct Answer:
+[d] Has no effect on the long-run growth rate of output per worker, but raises its long-run level
+
+Explanation:
+The correct answer is: Has no effect on the long-run growth rate of output per worker, but raises its long-run level
+
+--------------------------------------------------
+
+Question ID: q-008
+Source Quiz: 1
+Source Image(s): 1_quiz_2part.png
+
+Question:
+Assume a closed economy, zero public saving, and private saving S = sY. Then investment is:
+
+Answers:
+[a] I = sdeltaY
+[b] I = Y / s
+[c] I = sY
+[d] I = (1 - s)Y
+
+Correct Answer:
+[c] I = sY
+
+Explanation:
+The correct answer is: I = sY
+
+--------------------------------------------------
+
+Question ID: q-009
+Source Quiz: 1
+Source Image(s): 1_quiz_2part.png
+
+Question:
+Two countries have identical GDP per capita today. Country A grows at 1% per year, while Country B grows at 2% per year for the next 50 years. The main implication of this difference is that:
+
+Answers:
+[a] The income difference between the two countries will remain small because growth rates differ by only 1 percentage point.
+[b] Country B will have a slightly higher GDP per capita, but the difference will be economically negligible.
+[c] Country B will end up with a much higher GDP per capita due to compounding over time.
+[d] The higher growth rate of Country B is irrelevant for long-run living standards.
+
+Correct Answer:
+[c] Country B will end up with a much higher GDP per capita due to compounding over time.
+
+Explanation:
+The correct answer is: Country B will end up with a much higher GDP per capita due to compounding over time.
+
+--------------------------------------------------
+
+Question ID: q-010
+Source Quiz: 1
+Source Image(s): 1_quiz_2part.png
+
+Question:
+In steady state (with constant employment and no technological progress), capital per worker is constant. The steady-state condition is:
+
+Answers:
+[a] f(k*) = sdelta
+[b] s f(k*) = delta k*
+[c] delta f(k*) = k*
+[d] s f(k*) > delta k*
+
+Correct Answer:
+[b] s f(k*) = delta k*
+
+Explanation:
+The correct answer is: s f(k*) = delta k*
+
+--------------------------------------------------
+
+Question ID: q-011
+Source Quiz: 3
+Source Image(s): 3_quiz_1part.png
+
+Question:
+In a Solow model with technological progress, a permanent increase in the saving rate:
+
+Answers:
+[a] Permanently increases the long-run growth rate of output per worker
+[b] Leaves the long-run growth rate unchanged but raises the long-run level of output per effective worker
+[c] Leaves both the long-run growth rate and the long-run level of output per effective worker unchanged
+[d] Permanently decreases the long-run growth rate of output per worker
+
+Correct Answer:
+[b] Leaves the long-run growth rate unchanged but raises the long-run level of output per effective worker
+
+Explanation:
+The correct answer is: Leaves the long-run growth rate unchanged but raises the long-run level of output per effective worker
+
+--------------------------------------------------
+
+Question ID: q-012
+Source Quiz: 3
+Source Image(s): 3_quiz_1part.png
+
+Question:
+Climate change represents a fundamental market failure mainly because:
+
+Answers:
+[a] Emissions directly reduce labour supply in all economies
+[b] Private firms always underproduce energy
+[c] Emissions impose social costs that are not fully reflected in private decisions
+[d] Climate damages are purely measurement errors
+
+Correct Answer:
+[c] Emissions impose social costs that are not fully reflected in private decisions
+
+Explanation:
+The correct answer is: Emissions impose social costs that are not fully reflected in private decisions
+
+--------------------------------------------------
+
+Question ID: q-013
+Source Quiz: 3
+Source Image(s): 3_quiz_1part.png
+
+Question:
+Why is the statement "automation destroys jobs" incomplete?
+
+Answers:
+[a] Automation always reduces aggregate demand
+[b] Automation only creates jobs if wages fall
+[c] Automation can destroy some jobs while also creating new tasks and new sources of demand
+[d] Automation destroys jobs and never creates new ones
+
+Correct Answer:
+[c] Automation can destroy some jobs while also creating new tasks and new sources of demand
+
+Explanation:
+The correct answer is: Automation can destroy some jobs while also creating new tasks and new sources of demand
+
+--------------------------------------------------
+
+Question ID: q-014
+Source Quiz: 3
+Source Image(s): 3_quiz_1part.png
+
+Question:
+To keep capital per effective worker constant when depreciation is delta, technological progress is g_A, and labour-force growth is g_N, investment must satisfy:
+
+Answers:
+[a] I = (delta + g_A + g_N)K
+[b] I = (delta + g_A)K
+[c] I = (delta + g_N)K
+[d] I = g_A K
+
+Correct Answer:
+[a] I = (delta + g_A + g_N)K
+
+Explanation:
+The correct answer is: I = (delta + g_A + g_N)K
+
+--------------------------------------------------
+
+Question ID: q-015
+Source Quiz: 3
+Source Image(s): 3_quiz_1part.png
+
+Question:
+The Gini coefficient equals zero when:
+
+Answers:
+[a] Everyone has the same income
+[b] One individual has all the income
+[c] The Lorenz curve lies above the 45-degree line
+[d] Income shares do not change over time
+
+Correct Answer:
+[a] Everyone has the same income
+
+Explanation:
+The correct answer is: Everyone has the same income
+
+--------------------------------------------------
+
+Question ID: q-016
+Source Quiz: 3
+Source Image(s): 3_quiz_2part.png
+
+Question:
+One key reason institutions matter for long-run economic performance is that they affect:
+
+Answers:
+[a] Incentives to invest, innovate, and adopt new technologies
+[b] Returns to scale in production
+[c] National accounting identities
+[d] The definition of effective labour
+
+Correct Answer:
+[a] Incentives to invest, innovate, and adopt new technologies
+
+Explanation:
+The correct answer is: Incentives to invest, innovate, and adopt new technologies
+
+--------------------------------------------------
+
+Question ID: q-017
+Source Quiz: 3
+Source Image(s): 3_quiz_2part.png
+
+Question:
+Major new technologies often do not lead to immediate large increases in measured productivity mainly because:
+
+Answers:
+[a] Firms must reorganize production and make complementary investments, so diffusion takes time
+[b] Higher productivity mechanically reduces total output
+[c] New technologies affect consumption but not production
+[d] New technologies are typically mismeasured and therefore have no real effects
+
+Correct Answer:
+[a] Firms must reorganize production and make complementary investments, so diffusion takes time
+
+Explanation:
+The correct answer is: Firms must reorganize production and make complementary investments, so diffusion takes time
+
+--------------------------------------------------
+
+Question ID: q-018
+Source Quiz: 3
+Source Image(s): 3_quiz_2part.png
+
+Question:
+Countries that are far from the technological frontier can experience rapid growth mainly because they can:
+
+Answers:
+[a] Increase depreciation rates to raise investment
+[b] Increase saving rates to permanently raise growth
+[c] Adopt and adapt existing technologies developed elsewhere
+[d] Reduce population growth to raise output per worker growth
+
+Correct Answer:
+[c] Adopt and adapt existing technologies developed elsewhere
+
+Explanation:
+The correct answer is: Adopt and adapt existing technologies developed elsewhere
+
+--------------------------------------------------
+
+Question ID: q-019
+Source Quiz: 3
+Source Image(s): 3_quiz_2part.png
+
+Question:
+Automation typically replaces:
+
+Answers:
+[a] Specific tasks within occupations
+[b] Entire occupations one-for-one
+[c] Only low-skill service jobs
+[d] Only high-skill abstract tasks
+
+Correct Answer:
+[a] Specific tasks within occupations
+
+Explanation:
+The correct answer is: Specific tasks within occupations
+
+--------------------------------------------------
+
+Question ID: q-020
+Source Quiz: 3
+Source Image(s): 3_quiz_2part.png
+
+Question:
+In a Solow model with technological progress at rate g_A and labour-force growth at rate g_N, what is the long-run growth rate of output per worker, Y/N?
+
+Answers:
+[a] g_N
+[b] 0
+[c] g_A + g_N
+[d] g_A
+
+Correct Answer:
+[d] g_A
+
+Explanation:
+The correct answer is: g_A
+
+--------------------------------------------------
+
+Question ID: q-021
+Source Quiz: 5
+Source Image(s): 5_quiz_1part.png
+
+Question:
+A key difficulty in identifying asset-price bubbles in real time is that:
+
+Answers:
+[a] Bubbles can only occur in housing markets
+[b] Asset prices always equal fundamental values
+[c] Bubbles are defined by illegal behaviour
+[d] High prices may reflect either fundamentals or overly optimistic expectations
+
+Correct Answer:
+[d] High prices may reflect either fundamentals or overly optimistic expectations
+
+Explanation:
+The correct answer is: High prices may reflect either fundamentals or overly optimistic expectations
+
+--------------------------------------------------
+
+Question ID: q-022
+Source Quiz: 5
+Source Image(s): 5_quiz_1part.png
+
+Question:
+When the yield curve is upward sloping by more than can be explained by term premia alone, this typically indicates that markets expect:
+
+Answers:
+[a] Future short-term interest rates to be constant
+[b] Future short-term interest rates to be lower
+[c] Future short-term interest rates to be higher
+[d] Inflation to be zero at all maturities
+
+Correct Answer:
+[c] Future short-term interest rates to be higher
+
+Explanation:
+The correct answer is: Future short-term interest rates to be higher
+
+--------------------------------------------------
+
+Question ID: q-023
+Source Quiz: 5
+Source Image(s): 5_quiz_1part.png
+
+Question:
+Holding expected future payments constant, an increase in interest rates causes the price of an existing bond to:
+
+Answers:
+[a] Increase initially and then fall
+[b] Increase
+[c] Remain unchanged
+[d] Decrease
+
+Correct Answer:
+[d] Decrease
+
+Explanation:
+The correct answer is: Decrease
+
+--------------------------------------------------
+
+Question ID: q-024
+Source Quiz: 5
+Source Image(s): 5_quiz_1part.png
+
+Question:
+In the consumption framework, current consumption depends primarily on:
+
+Answers:
+[a] Expected future income only
+[b] Current income only
+[c] Total wealth, including human and non-human wealth
+[d] Past consumption levels
+
+Correct Answer:
+[c] Total wealth, including human and non-human wealth
+
+Explanation:
+The correct answer is: Total wealth, including human and non-human wealth
+
+--------------------------------------------------
+
+Question ID: q-025
+Source Quiz: 5
+Source Image(s): 5_quiz_1part.png
+
+Question:
+Firms are more likely to invest when:
+
+Answers:
+[a] Current profits are low
+[b] The present value of expected future profits is high
+[c] Interest rates do not affect investment decisions
+[d] Depreciation is irrelevant
+
+Correct Answer:
+[b] The present value of expected future profits is high
+
+Explanation:
+The correct answer is: The present value of expected future profits is high
+
+--------------------------------------------------
+
+Question ID: q-026
+Source Quiz: 5
+Source Image(s): 5_quiz_2part.png
+
+Question:
+A stock price today is high mainly because markets expect:
+
+Answers:
+[a] High past dividends
+[b] Permanently low inflation
+[c] High future dividends or lower future interest rates
+[d] Firms to reduce investment
+
+Correct Answer:
+[c] High future dividends or lower future interest rates
+
+Explanation:
+The correct answer is: High future dividends or lower future interest rates
+
+--------------------------------------------------
+
+Question ID: q-027
+Source Quiz: 5
+Source Image(s): 5_quiz_2part.png
+
+Question:
+In the investment framework, a higher real interest rate reduces investment mainly by:
+
+Answers:
+[a] Increasing expected profits
+[b] Increasing the cost of holding capital (raising r + delta)
+[c] Reducing depreciation
+[d] Eliminating uncertainty about future profits
+
+Correct Answer:
+[b] Increasing the cost of holding capital (raising r + delta)
+
+Explanation:
+The correct answer is: Increasing the cost of holding capital (raising r + delta)
+
+--------------------------------------------------
+
+Question ID: q-028
+Source Quiz: 5
+Source Image(s): 5_quiz_2part.png
+
+Question:
+One reason investment is more volatile than consumption is that:
+
+Answers:
+[a] Investment reacts strongly to changes in expected future sales and profits
+[b] Capital depreciates instantaneously
+[c] Households do not smooth consumption
+[d] Consumption responds one-for-one to temporary income changes
+
+Correct Answer:
+[a] Investment reacts strongly to changes in expected future sales and profits
+
+Explanation:
+The correct answer is: Investment reacts strongly to changes in expected future sales and profits
+
+--------------------------------------------------
+
+Question ID: q-029
+Source Quiz: 5
+Source Image(s): 5_quiz_2part.png
+
+Question:
+If households experience a purely transitory increase in income, current consumption typically:
+
+Answers:
+[a] Increases one-for-one with income
+[b] Increases by less than income
+[c] Remains unchanged regardless of expectations
+[d] Increases by more than income
+
+Correct Answer:
+[b] Increases by less than income
+
+Explanation:
+The correct answer is: Increases by less than income
+
+--------------------------------------------------
+
+Question ID: q-030
+Source Quiz: 5
+Source Image(s): 5_quiz_2part.png
+
+Question:
+Holding the timing and size of payments fixed, the present discounted value (PDV) of a stream of future payments is higher when:
+
+Answers:
+[a] Payments are received further in the future
+[b] The discount rate is constant over time
+[c] The discount rate is lower
+[d] The discount rate is higher
+
+Correct Answer:
+[c] The discount rate is lower
+
+Explanation:
+The correct answer is: The discount rate is lower
+
+--------------------------------------------------
+
+Question ID: q-031
+Source Quiz: 7
+Source Image(s): 7_quiz_1part.png
+
+Question:
+Let the nominal exchange rate be defined as E = units of foreign currency per 1 unit of domestic currency. Under this definition, an appreciation of the domestic currency means that:
+
+Answers:
+[a] E decreases
+[b] Net exports must increase immediately
+[c] E increases
+[d] E remains constant
+
+Correct Answer:
+[c] E increases
+
+Explanation:
+The correct answer is: E increases
+
+--------------------------------------------------
+
+Question ID: q-032
+Source Quiz: 7
+Source Image(s): 7_quiz_1part.png
+
+Question:
+A commonly used simple measure of goods-market openness is:
+
+Answers:
+[a] NX / IM
+[b] (X + IM) / Y
+[c] (X - IM) / Y
+[d] IM / X
+
+Correct Answer:
+[b] (X + IM) / Y
+
+Explanation:
+The correct answer is: (X + IM) / Y
+
+--------------------------------------------------
+
+Question ID: q-033
+Source Quiz: 7
+Source Image(s): 7_quiz_1part.png
+
+Question:
+Under uncovered interest parity (UIP), if the domestic interest rate is higher than the foreign interest rate, then (all else equal) investors must expect the domestic currency to:
+
+Answers:
+[a] Appreciate in expectation
+[b] Remain unchanged in expectation
+[c] Generate a guaranteed arbitrage profit
+[d] Depreciate in expectation
+
+Correct Answer:
+[d] Depreciate in expectation
+
+Explanation:
+The correct answer is: Depreciate in expectation
+
+--------------------------------------------------
+
+Question ID: q-034
+Source Quiz: 7
+Source Image(s): 7_quiz_1part.png
+
+Question:
+Exports of goods and services can exceed GDP because:
+
+Answers:
+[a] A country with a trade surplus must have exports greater than GDP
+[b] Exports are measured in nominal terms, while GDP is always measured in real terms
+[c] GDP excludes services, so exports can be larger than GDP
+[d] Exports are recorded as gross shipments and may include imported intermediate inputs, while GDP measures domestic value added
+
+Correct Answer:
+[d] Exports are recorded as gross shipments and may include imported intermediate inputs, while GDP measures domestic value added
+
+Explanation:
+The correct answer is: Exports are recorded as gross shipments and may include imported intermediate inputs, while GDP measures domestic value added
+
+--------------------------------------------------
+
+Question ID: q-035
+Source Quiz: 7
+Source Image(s): 7_quiz_1part.png
+
+Question:
+Suppose the nominal exchange rate is constant over the year. Domestic prices rise faster than foreign prices. What happens to the competitiveness of domestic goods?
+
+Answers:
+[a] The effect cannot be determined without knowing the trade balance
+[b] Domestic goods become less competitive
+[c] Domestic goods become more competitive
+[d] Competitiveness remains unchanged
+
+Correct Answer:
+[b] Domestic goods become less competitive
+
+Explanation:
+The correct answer is: Domestic goods become less competitive
+
+--------------------------------------------------
+
+Question ID: q-036
+Source Quiz: 9
+Source Image(s): 9_quiz_1part.png
+
+Question:
+Imports IM depend on domestic income Y and the real exchange rate e. Which change unambiguously increases imports?
+
+Answers:
+[a] Y falls and e rises (real appreciation)
+[b] Y rises and e rises (real appreciation)
+[c] Y falls and e falls (real depreciation)
+[d] Y rises and e falls (real depreciation)
+
+Correct Answer:
+[b] Y rises and e rises (real appreciation)
+
+Explanation:
+The correct answer is: Y rises and e rises (real appreciation)
+
+--------------------------------------------------
+
+Question ID: q-037
+Source Quiz: 9
+Source Image(s): 9_quiz_1part.png
+
+Question:
+Hold i* and E^e fixed. If the domestic interest rate i increases, UIP implies that E must:
+
+Answers:
+[a] Rise
+[b] Remain unchanged
+[c] Become indeterminate
+[d] Fall
+
+Correct Answer:
+[a] Rise
+
+Explanation:
+The correct answer is: Rise
+
+--------------------------------------------------
+
+Question ID: q-038
+Source Quiz: 9
+Source Image(s): 9_quiz_1part.png
+
+Question:
+A real depreciation can improve net exports through a competitiveness (quantity) channel, but it can also raise the import bill in domestic-goods terms. Which condition makes an improvement in NX more likely?
+
+Answers:
+[a] Export and import quantities barely respond to relative-price changes.
+[b] Export and import quantities respond strongly to relative-price changes.
+[c] Foreign income Y* must be constant.
+[d] Domestic income Y must be constant.
+
+Correct Answer:
+[b] Export and import quantities respond strongly to relative-price changes.
+
+Explanation:
+The correct answer is: Export and import quantities respond strongly to relative-price changes.
+
+--------------------------------------------------
+
+Question ID: q-039
+Source Quiz: 9
+Source Image(s): 9_quiz_1part.png
+
+Question:
+Net exports are NX = X - IM / e. Treating NX as a function NX(Y, Y*, e), which sign pattern is correct?
+
+Answers:
+[a] (+, +, -)
+[b] (+, -, +)
+[c] (-, +, -)
+[d] (-, +, +)
+
+Correct Answer:
+[c] (-, +, -)
+
+Explanation:
+The correct answer is: (-, +, -)
+
+--------------------------------------------------
+
+Question ID: q-040
+Source Quiz: 9
+Source Image(s): 9_quiz_1part.png
+
+Question:
+In the short-run benchmark, which pair of assumptions is imposed?
+
+Answers:
+[a] P = P* = 1 so e = E, and pi^e = 0 so r = i
+[b] P = P* = 1 so e = E, and pi^e = 0 so r = 0
+[c] P = P* = 0 so e = E, and pi^e = 1 so r = i - 1
+[d] P = P* = 1 so e = 1, and pi^e = 0 so r = 0
+
+Correct Answer:
+[a] P = P* = 1 so e = E, and pi^e = 0 so r = i
+
+Explanation:
+The correct answer is: P = P* = 1 so e = E, and pi^e = 0 so r = i
+
+--------------------------------------------------
+
+Question ID: q-041
+Source Quiz: 9
+Source Image(s): 9_quiz_2part.png
+
+Question:
+A country credibly pegs the exchange rate at E = Ebar, and markets expect E^e = Ebar. What must hold for the domestic interest rate i?
+
+Answers:
+[a] i can be chosen independently of i*
+[b] i < i*
+[c] i = i*
+[d] i > i*
+
+Correct Answer:
+[c] i = i*
+
+Explanation:
+The correct answer is: i = i*
+
+--------------------------------------------------
+
+Question ID: q-042
+Source Quiz: 9
+Source Image(s): 9_quiz_2part.png
+
+Question:
+Uncovered interest parity implies (1 + i) = (1 + i*)(E / E^e). Solving for E gives:
+
+Answers:
+[a] E = ((1 + i) / (1 + i*)) (1 / E^e)
+[b] E = ((1 + i) / (1 + i*)) E^e
+[c] E = (1 + i)(1 + i*) E^e
+[d] E = ((1 + i*) / (1 + i)) E^e
+
+Correct Answer:
+[b] E = ((1 + i) / (1 + i*)) E^e
+
+Explanation:
+The correct answer is: E = ((1 + i) / (1 + i*)) E^e
+
+--------------------------------------------------
+
+Question ID: q-043
+Source Quiz: 9
+Source Image(s): 9_quiz_2part.png
+
+Question:
+Let Y_(TB) be the level of output at which trade is balanced (NX = 0). If the economy produces Y > Y_(TB), what does this imply?
+
+Answers:
+[a] NX > 0 (trade surplus)
+[b] NX = 0 (balanced trade)
+[c] NX < 0 (trade deficit)
+[d] The sign of NX cannot be inferred from Y relative to Y_(TB)
+
+Correct Answer:
+[c] NX < 0 (trade deficit)
+
+Explanation:
+The correct answer is: NX < 0 (trade deficit)
+
+--------------------------------------------------
+
+Question ID: q-044
+Source Quiz: 9
+Source Image(s): 9_quiz_2part.png
+
+Question:
+Assume the central bank keeps the policy rate fixed at i = ibar (and i* and E^e are unchanged). If government spending increases, which combination is implied?
+
+Answers:
+[a] Y rises, E unchanged, NX falls
+[b] Y falls, E rises, NX falls
+[c] Y unchanged, E falls, NX rises
+[d] Y rises, E rises, NX rises
+
+Correct Answer:
+[a] Y rises, E unchanged, NX falls
+
+Explanation:
+The correct answer is: Y rises, E unchanged, NX falls
+
+--------------------------------------------------
+
+Question ID: q-045
+Source Quiz: 9
+Source Image(s): 9_quiz_2part.png
+
+Question:
+Domestic demand is DD = C + I + G. The demand for domestic goods adjusts domestic demand for trade flows. Which expression is correct?
+
+Answers:
+[a] Z = DD + X - IM / e
+[b] Z = DD - X + IM / e
+[c] DD = C + I + G + X - IM / e
+[d] DD = C + I + G + X - IM
+
+Correct Answer:
+[a] Z = DD + X - IM / e
+
+Explanation:
+The correct answer is: Z = DD + X - IM / e
+
+--------------------------------------------------
+
+Question ID: q-046
+Source Quiz: 11
+Source Image(s): 11_quiz_1part.png
+
+Question:
+Which of the following is not a main source of uncertainty in policy transmission?
+
+Answers:
+[a] Uncertainty about whether accounting identities like Y = C + I + G + X - IM hold
+[b] Uncertainty about lags (timing) between policy and outcomes
+[c] Uncertainty about the size of multipliers and the strength of channels
+[d] Uncertainty about diagnosis (e.g., whether unemployment is cyclical or the natural rate has shifted)
+
+Correct Answer:
+[a] Uncertainty about whether accounting identities like Y = C + I + G + X - IM hold
+
+Explanation:
+The correct answer is: Uncertainty about whether accounting identities like Y = C + I + G + X - IM hold
+
+--------------------------------------------------
+
+Question ID: q-047
+Source Quiz: 11
+Source Image(s): 11_quiz_1part.png
+
+Question:
+Which situation best matches a crisis mechanism driven by persistent real overvaluation under a fixed exchange rate?
+
+Answers:
+[a] A strong improvement in competitiveness and a current-account surplus
+[b] A permanent decrease in the natural level of output Y_n that raises domestic competitiveness
+[c] A sudden increase in foreign output Y* that raises exports
+[d] A persistent real overvaluation (high e) that reduces competitiveness and worsens the current account
+
+Correct Answer:
+[d] A persistent real overvaluation (high e) that reduces competitiveness and worsens the current account
+
+Explanation:
+The correct answer is: A persistent real overvaluation (high e) that reduces competitiveness and worsens the current account
+
+--------------------------------------------------
+
+Question ID: q-048
+Source Quiz: 11
+Source Image(s): 11_quiz_1part.png
+
+Question:
+Suppose a country starts with an overvalued real exchange rate (too high e) under a credible peg E = Ebar. In the medium run, the real exchange rate must fall (a real depreciation). Under a peg, the most direct channel for that medium-run real depreciation is:
+
+Answers:
+[a] A rise in E (nominal appreciation)
+[b] A fall in E (nominal depreciation)
+[c] An increase in P / P* (domestic inflation higher than abroad)
+[d] A fall in P / P* (domestic prices/inflation lower than abroad)
+
+Correct Answer:
+[d] A fall in P / P* (domestic prices/inflation lower than abroad)
+
+Explanation:
+The correct answer is: A fall in P / P* (domestic prices/inflation lower than abroad)
+
+--------------------------------------------------
+
+Question ID: q-049
+Source Quiz: 11
+Source Image(s): 11_quiz_1part.png
+
+Question:
+Consider the process of adjustment toward the medium run. Which statement best matches the main adjustment channel under a flexible exchange-rate regime versus a credible peg?
+
+Answers:
+[a] Flexible: mainly through the nominal exchange rate E; Peg: mainly through relative prices P / P*
+[b] Flexible: mainly through output Y; Peg: mainly through foreign output Y*
+[c] Flexible: mainly through relative prices P / P*; Peg: mainly through the nominal exchange rate E
+[d] Flexible and peg regimes use the same main adjustment channel in the medium run.
+
+Correct Answer:
+[a] Flexible: mainly through the nominal exchange rate E; Peg: mainly through relative prices P / P*
+
+Explanation:
+The correct answer is: Flexible: mainly through the nominal exchange rate E; Peg: mainly through relative prices P / P*
+
+--------------------------------------------------
+
+Question ID: q-050
+Source Quiz: 11
+Source Image(s): 11_quiz_1part.png
+
+Question:
+Which arrangement typically implies the strongest commitment to a fixed exchange rate and therefore the least monetary policy autonomy?
+
+Answers:
+[a] Dollarisation / euroisation
+[b] Soft peg
+[c] Currency board
+[d] Hard peg (but still a domestic currency)
+
+Correct Answer:
+[a] Dollarisation / euroisation
+
+Explanation:
+The correct answer is: Dollarisation / euroisation
+
+--------------------------------------------------
+
+Question ID: q-051
+Source Quiz: 11
+Source Image(s): 11_quiz_2part.png
+
+Question:
+Why can a strict balanced-budget rule be harmful?
+
+Answers:
+[a] It guarantees that public debt always rises.
+[b] It increases the credibility of monetary policy but not fiscal policy.
+[c] It can force fiscal tightening in recessions (when revenues fall and spending needs rise), undermining automatic stabilisers and deepening downturns.
+[d] It forces fiscal policy to be countercyclical in recessions.
+
+Correct Answer:
+[c] It can force fiscal tightening in recessions (when revenues fall and spending needs rise), undermining automatic stabilisers and deepening downturns.
+
+Explanation:
+The correct answer is: It can force fiscal tightening in recessions (when revenues fall and spending needs rise), undermining automatic stabilisers and deepening downturns.
+
+--------------------------------------------------
+
+Question ID: q-052
+Source Quiz: 11
+Source Image(s): 11_quiz_2part.png
+
+Question:
+Which statement best describes the distinction between strict rules and better institutions for establishing credibility?
+
+Answers:
+[a] Strict rules always dominate better institutions because they fully eliminate uncertainty.
+[b] Better institutions are unnecessary if the government announces its goals clearly.
+[c] Strict rules increase flexibility relative to discretion.
+[d] Better institutions can improve credibility while preserving flexibility; overly tight rules may reduce the ability to stabilise the economy.
+
+Correct Answer:
+[d] Better institutions can improve credibility while preserving flexibility; overly tight rules may reduce the ability to stabilise the economy.
+
+Explanation:
+The correct answer is: Better institutions can improve credibility while preserving flexibility; overly tight rules may reduce the ability to stabilise the economy.
+
+--------------------------------------------------
+
+Question ID: q-053
+Source Quiz: 11
+Source Image(s): 11_quiz_2part.png
+
+Question:
+Which statement best captures the key medium-run comparison between a fixed nominal exchange rate (peg) and a flexible exchange rate (float)?
+
+Answers:
+[a] Under a peg, medium-run output is always higher than under a float.
+[b] In the medium run, the economy converges to different natural output levels depending on the exchange-rate regime.
+[c] Under a float, the real exchange rate cannot change in the medium run.
+[d] In the medium run, the economy converges to the same output and real exchange rate under a peg or a float; the short-run adjustment paths differ.
+
+Correct Answer:
+[d] In the medium run, the economy converges to the same output and real exchange rate under a peg or a float; the short-run adjustment paths differ.
+
+Explanation:
+The correct answer is: In the medium run, the economy converges to the same output and real exchange rate under a peg or a float; the short-run adjustment paths differ.
+
+--------------------------------------------------
+
+Question ID: q-054
+Source Quiz: 11
+Source Image(s): 11_quiz_2part.png
+
+Question:
+In the time-inconsistency logic, why can a lack of commitment lead to worse outcomes than credible commitment?
+
+Answers:
+[a] With commitment, unemployment becomes permanently zero.
+[b] With commitment, policymakers can always generate surprise inflation.
+[c] Without commitment, policymakers cannot change inflation.
+[d] Without commitment, private agents anticipate the future temptation to deviate, so expectations adjust and the intended benefits of surprise inflation disappear.
+
+Correct Answer:
+[d] Without commitment, private agents anticipate the future temptation to deviate, so expectations adjust and the intended benefits of surprise inflation disappear.
+
+Explanation:
+The correct answer is: Without commitment, private agents anticipate the future temptation to deviate, so expectations adjust and the intended benefits of surprise inflation disappear.
+
+--------------------------------------------------
+
+Question ID: q-055
+Source Quiz: 11
+Source Image(s): 11_quiz_2part.png
+
+Question:
+What is the main mechanism by which greater central bank independence can reduce inflation?
+
+Answers:
+[a] It directly lowers the natural rate of unemployment u_n.
+[b] It guarantees permanently higher output growth.
+[c] It eliminates all supply shocks.
+[d] It makes low-inflation announcements more credible, anchoring expectations and reducing the incentive for surprise inflation.
+
+Correct Answer:
+[d] It makes low-inflation announcements more credible, anchoring expectations and reducing the incentive for surprise inflation.
+
+Explanation:
+The correct answer is: It makes low-inflation announcements more credible, anchoring expectations and reducing the incentive for surprise inflation.
+
+--------------------------------------------------
+
+Question ID: q-056
+Source Quiz: 13
+Source Image(s): 13_quiz_1part.png
+
+Question:
+Which set of features best describes an inflation-targeting framework?
+
+Answers:
+[a] A constant growth rate of the monetary base as the sole objective; no announcements about inflation.
+[b] A permanent zero inflation target with no concern for output fluctuations.
+[c] A fixed exchange rate used as the nominal anchor; policy-rate decisions set to keep the nominal exchange rate constant; no role for forecasts.
+[d] An explicit inflation objective; policy-rate decisions aimed at returning inflation to target over time; forecast-based decisions; transparency; flexibility about output stabilisation.
+
+Correct Answer:
+[d] An explicit inflation objective; policy-rate decisions aimed at returning inflation to target over time; forecast-based decisions; transparency; flexibility about output stabilisation.
+
+Explanation:
+The correct answer is: An explicit inflation objective; policy-rate decisions aimed at returning inflation to target over time; forecast-based decisions; transparency; flexibility about output stabilisation.
+
+--------------------------------------------------
+
+Question ID: q-057
+Source Quiz: 13
+Source Image(s): 13_quiz_1part.png
+
+Question:
+Holding spending other than interest payments and taxes (net of transfers) unchanged, which change increases the total deficit but leaves the primary deficit unchanged?
+
+Answers:
+[a] A one-off increase in government purchases (excluding interest payments), financed by issuing new debt
+[b] A rise in government purchases (excluding interest payments)
+[c] A fall in taxes (net of transfers)
+[d] A higher interest rate on existing government debt
+
+Correct Answer:
+[d] A higher interest rate on existing government debt
+
+Explanation:
+The correct answer is: A higher interest rate on existing government debt
+
+--------------------------------------------------
+
+Question ID: q-058
+Source Quiz: 13
+Source Image(s): 13_quiz_1part.png
+
+Question:
+With unchanged tax and spending rules, output returns from below potential back to potential. What happens to the cyclical component of the deficit?
+
+Answers:
+[a] It rises because output is higher.
+[b] It falls toward zero; what remains is the structural (cyclically adjusted) component.
+[c] It becomes permanently larger because the debt stock is higher.
+[d] It is unchanged because the deficit is defined independently of the business cycle.
+
+Correct Answer:
+[b] It falls toward zero; what remains is the structural (cyclically adjusted) component.
+
+Explanation:
+The correct answer is: It falls toward zero; what remains is the structural (cyclically adjusted) component.
+
+--------------------------------------------------
+
+Question ID: q-059
+Source Quiz: 13
+Source Image(s): 13_quiz_1part.png
+
+Question:
+Why can targeting a fixed growth rate of money lead to unstable outcomes for interest rates and activity?
+
+Answers:
+[a] Because inflation is unrelated to money in the long run.
+[b] Because the policy rate is mechanically fixed under money targeting.
+[c] Because banks cannot create deposits when interest rates change.
+[d] Shifts in money demand can make the relationship between money, interest rates, and inflation unreliable.
+
+Correct Answer:
+[d] Shifts in money demand can make the relationship between money, interest rates, and inflation unreliable.
+
+Explanation:
+The correct answer is: Shifts in money demand can make the relationship between money, interest rates, and inflation unreliable.
+
+--------------------------------------------------
+
+Question ID: q-060
+Source Quiz: 13
+Source Image(s): 13_quiz_1part.png
+
+Question:
+Which policy is designed to reduce systemic risk by directly limiting leverage in a specific market (such as housing), rather than by changing the policy interest rate?
+
+Answers:
+[a] Deposit insurance that protects small depositors
+[b] Emergency liquidity lending to solvent institutions (lender of last resort)
+[c] A cap on loan-to-value (LTV) ratios for mortgages
+[d] A promise to keep inflation at exactly zero permanently
+
+Correct Answer:
+[c] A cap on loan-to-value (LTV) ratios for mortgages
+
+Explanation:
+The correct answer is: A cap on loan-to-value (LTV) ratios for mortgages
+
+--------------------------------------------------
+
+Question ID: q-061
+Source Quiz: 13
+Source Image(s): 13_quiz_2part.png
+
+Question:
+When inflation rises above target, why does stabilising inflation typically require raising the nominal policy rate by more than the increase in inflation?
+
+Answers:
+[a] To increase the real interest rate and reduce spending, helping bring inflation back down.
+[b] Because raising the nominal rate changes potential output directly.
+[c] Because unemployment is fixed at its natural rate by assumption.
+[d] To keep the real interest rate unchanged when inflation rises.
+
+Correct Answer:
+[a] To increase the real interest rate and reduce spending, helping bring inflation back down.
+
+Explanation:
+The correct answer is: To increase the real interest rate and reduce spending, helping bring inflation back down.
+
+--------------------------------------------------
+
+Question ID: q-062
+Source Quiz: 13
+Source Image(s): 13_quiz_2part.png
+
+Question:
+Which statement best describes how government debt changes over time?
+
+Answers:
+[a] Debt rises when the government runs a primary deficit and/or must pay interest on existing debt.
+[b] Debt cannot rise if taxes (net of transfers) equal government spending excluding interest payments.
+[c] Debt rises only when the government runs a primary deficit; interest payments never require issuing new debt.
+[d] Debt rises only when the policy interest rate increases; otherwise the debt stock is unchanged.
+
+Correct Answer:
+[a] Debt rises when the government runs a primary deficit and/or must pay interest on existing debt.
+
+Explanation:
+The correct answer is: Debt rises when the government runs a primary deficit and/or must pay interest on existing debt.
+
+--------------------------------------------------
+
+Question ID: q-063
+Source Quiz: 13
+Source Image(s): 13_quiz_2part.png
+
+Question:
+A country has high debt. Investors begin to fear default, and the interest rate on government borrowing rises. Which mechanism can make these default fears self-fulfilling?
+
+Answers:
+[a] A higher interest rate automatically increases growth, so debt becomes easier to sustain.
+[b] A higher interest rate raises interest payments, making required fiscal adjustment larger, which can increase default risk further.
+[c] A higher interest rate reduces the debt stock immediately, so default risk disappears.
+[d] A higher interest rate lowers taxes, so the primary balance improves automatically.
+
+Correct Answer:
+[b] A higher interest rate raises interest payments, making required fiscal adjustment larger, which can increase default risk further.
+
+Explanation:
+The correct answer is: A higher interest rate raises interest payments, making required fiscal adjustment larger, which can increase default risk further.
+
+--------------------------------------------------
+
+Question ID: q-064
+Source Quiz: 13
+Source Image(s): 13_quiz_2part.png
+
+Question:
+The benchmark proposition that private saving offsets a deficit one-for-one relies on strong assumptions. Which assumption below is essential for that benchmark to hold?
+
+Answers:
+[a] The government always keeps the debt-to-GDP ratio constant.
+[b] The interest rate is always equal to the growth rate.
+[c] Households are not liquidity constrained and can adjust saving freely.
+[d] After a deficit today, the government never raises future taxes.
+
+Correct Answer:
+[c] Households are not liquidity constrained and can adjust saving freely.
+
+Explanation:
+The correct answer is: Households are not liquidity constrained and can adjust saving freely.
+
+--------------------------------------------------
+
+Question ID: q-065
+Source Quiz: 13
+Source Image(s): 13_quiz_2part.png
+
+Question:
+The policy rate is constrained near zero. The central bank wants to lower longer-term borrowing rates mainly by reducing term premia via portfolio-balance effects. Which policy tool best fits this description?
+
+Answers:
+[a] Macroprudential regulation (e.g., limits on leverage)
+[b] Forward guidance (commitment about the future path of short-term rates)
+[c] Credit easing (targeted interventions in specific credit markets)
+[d] Quantitative easing (large-scale asset purchases)
+
+Correct Answer:
+[d] Quantitative easing (large-scale asset purchases)
+
+Explanation:
+The correct answer is: Quantitative easing (large-scale asset purchases)
+
+--------------------------------------------------
